@@ -13,7 +13,7 @@ def health():
 @app.get("/me")
 def me():
     return {
-        "name": "Goodnessoladipo",
+        "name": "Goodness Oladipo",
         "email": "goodnessoladipo17@gmail.com",
         "github": "https://github.com/Tifestorm"
     }
